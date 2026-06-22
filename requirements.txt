@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-openai
+pydantic
+fastapi
+streamlit
+chromadb
+uvicorn
+python-dotenv
+tenacity
+langsmith
